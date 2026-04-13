@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Sooryavanshi</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/gallery.css" />
+</head>
+<body class="gallery-body">
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="loading-bar"></div>
+
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">SOORYAVANSHI</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="blog.html"     class="nav-link">Blog</a>
+        <a href="gallery.html"  class="nav-link active">Gallery</a>
+        <a href="about.html"    class="nav-link">About</a>
+        <a href="contact.html"  class="nav-link">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobile-menu">
+    <button class="menu-close" id="menu-close">✕</button>
+    <nav class="mobile-nav">
+      <a href="index.html"    class="mobile-nav-link">Home</a>
+      <a href="projects.html" class="mobile-nav-link">Projects</a>
+      <a href="blog.html"     class="mobile-nav-link">Blog</a>
+      <a href="gallery.html"  class="mobile-nav-link active">Gallery</a>
+      <a href="about.html"    class="mobile-nav-link">About</a>
+      <a href="contact.html"  class="mobile-nav-link">Contact</a>
+    </nav>
+    <div class="mobile-menu-footer"><p class="lineage">© THE SOORYAVANSHI LINEAGE</p></div>
+  </div>
+
+  <main class="gallery-main">
+    <header class="gallery-header reveal">
+      <p class="section-label">The Secure Archives</p>
+      <h1 class="gallery-title">Gallery</h1>
+      <p class="gallery-sub">A visual record of projects, explorations, and moments worth archiving. The private vault requires a security clearance.</p>
+    </header>
+
+    <!-- Public Section -->
+    <div class="gallery-section-head reveal">
+      <h2>Public Exhibition</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item reveal" data-delay="0">
+        <div class="gallery-placeholder">
+          <span class="gal-icon">🔭</span>
+          <span class="gal-label">Telescope Array Setup</span>
+        </div>
+        <div class="gallery-overlay"><span class="overlay-caption">Distributed Telescope Array — Node 1</span></div>
+      </div>
+      <div class="gallery-item reveal" data-delay="60">
+        <div class="gallery-placeholder">
+          <span class="gal-icon">🤖</span>
+          <span class="gal-label">Rover Mk.III Field Test</span>
+        </div>
+        <div class="gallery-overlay"><span class="overlay-caption">Autonomous Rover Mk.III — Desert Test</span></div>
+      </div>
+      <div class="gallery-item reveal" data-delay="120">
+        <div class="gallery-placeholder">
+          <span class="gal-icon">🌌</span>
+          <span class="gal-label">Stellar Navigation Sim</span>
+        </div>
+        <div class="gallery-overlay"><span class="overlay-caption">AstroNav AI — Simulation Render</span></div>
+      </div>
+      <div class="gallery-item reveal" data-delay="80">
+        <div class="gallery-placeholder">
+          <span class="gal-icon">⚙️</span>
+          <span class="gal-label">Helix OS Boot</span>
+        </div>
+        <div class="gallery-overlay"><span class="overlay-caption">Helix Kernel — First Successful Boot</span></div>
+      </div>
+      <div class="gallery-item reveal" data-delay="140">
+        <div class="gallery-placeholder">
+          <span class="gal-icon">📡</span>
+          <span class="gal-label">LIDAR Mapping</span>
+        </div>
+        <div class="gallery-overlay"><span class="overlay-caption">Rover SLAM — LIDAR Point Cloud</span></div>
+      </div>
+      <div class="gallery-item reveal" data-delay="200">
+        <div class="gallery-placeholder">
+          <span class="gal-icon">🧠</span>
+          <span class="gal-label">Neural Net Training</span>
+        </div>
+        <div class="gallery-overlay"><span class="overlay-caption">AstroNav — Training Loss Curves</span></div>
+      </div>
+      <div class="gallery-item reveal" data-delay="100">
+        <div class="gallery-placeholder">
+          <span class="gal-icon">💡</span>
+          <span class="gal-label">PCB Design</span>
+        </div>
+        <div class="gallery-overlay"><span class="overlay-caption">Rover PCB — Rev 3 Layout</span></div>
+      </div>
+      <div class="gallery-item reveal" data-delay="160">
+        <div class="gallery-placeholder">
+          <span class="gal-icon">📖</span>
+          <span class="gal-label">Research Notes</span>
+        </div>
+        <div class="gallery-overlay"><span class="overlay-caption">Handwritten derivations — SLAM equations</span></div>
+      </div>
+      <div class="gallery-item reveal" data-delay="220">
+        <div class="gallery-placeholder">
+          <span class="gal-icon">🌐</span>
+          <span class="gal-label">Network Topology</span>
+        </div>
+        <div class="gallery-overlay"><span class="overlay-caption">Distributed Array — Node Topology</span></div>
+      </div>
+    </div>
+
+    <!-- Vault Section -->
+    <div class="vault-section">
+      <div class="gallery-section-head reveal">
+        <h2>The Vault — Private Archives</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="vault-gate" id="vault-gate">
+        <span class="vault-icon">🔐</span>
+        <p class="vault-title">RESTRICTED ACCESS</p>
+        <p class="vault-sub">SECURITY CLEARANCE REQUIRED — ENTER PASSPHRASE</p>
+        <form id="vault-form">
+          <div class="key-input-wrapper">
+            <span class="key-prefix">KEY ›</span>
+            <input type="password" class="key-input" id="vault-key-input" placeholder="ENTER SECURITY PASS" autocomplete="off" />
+            <button type="submit" class="key-submit">VERIFY</button>
+          </div>
+          <p class="vault-status" id="vault-status"></p>
+        </form>
+      </div>
+
+      <div class="vault-content" id="vault-content">
+        <div class="vault-content-grid">
+          <div class="vault-file">
+            <div class="vault-file-icon">📄</div>
+            <p class="vault-file-name">research_notes_private.pdf</p>
+          </div>
+          <div class="vault-file">
+            <div class="vault-file-icon">📷</div>
+            <p class="vault-file-name">personal_archive_2024.zip</p>
+          </div>
+          <div class="vault-file">
+            <div class="vault-file-icon">📊</div>
+            <p class="vault-file-name">experimental_data.csv</p>
+          </div>
+          <div class="vault-file">
+            <div class="vault-file-icon">🔑</div>
+            <p class="vault-file-name">classified_schematics.pdf</p>
+          </div>
+          <div class="vault-file">
+            <div class="vault-file-icon">🎥</div>
+            <p class="vault-file-name">rover_test_footage.mp4</p>
+          </div>
+          <div class="vault-file">
+            <div class="vault-file-icon">📝</div>
+            <p class="vault-file-name">philosophy_drafts.md</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><span style="color:var(--accent)">✦</span> SOORYAVANSHI</div>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank">GitHub</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy">© The Sooryavanshi Lineage — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Sooryavanshi</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+</head>
+<body class="anime-body">
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="loading-bar"></div>
+  <div class="scanlines"></div>
+
+  <nav id="nav" class="nav-dark">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">SOORYAVANSHI</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+        <a href="blog.html"     class="nav-link">Blog</a>
+        <a href="gallery.html"  class="nav-link">Gallery</a>
+        <a href="about.html"    class="nav-link">About</a>
+        <a href="contact.html"  class="nav-link">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobile-menu">
+    <button class="menu-close" id="menu-close">✕</button>
+    <nav class="mobile-nav">
+      <a href="index.html"    class="mobile-nav-link">Home</a>
+      <a href="projects.html" class="mobile-nav-link active">Projects</a>
+      <a href="blog.html"     class="mobile-nav-link">Blog</a>
+      <a href="gallery.html"  class="mobile-nav-link">Gallery</a>
+      <a href="about.html"    class="mobile-nav-link">About</a>
+      <a href="contact.html"  class="mobile-nav-link">Contact</a>
+    </nav>
+    <div class="mobile-menu-footer"><p class="lineage">© THE SOORYAVANSHI LINEAGE</p></div>
+  </div>
+
+  <!-- Main -->
+  <main class="projects-main">
+    <header class="projects-header reveal">
+      <p class="header-label">// CLASSIFIED DATABASE // VAULT ACCESS GRANTED</p>
+      <h1 class="projects-title">PROJECTS</h1>
+      <p class="projects-sub">[ LOADING 6 ENTRIES — ASTROPHYSICS · AI · ROBOTICS · PHILOSOPHY · SYSTEMS ]</p>
+      <div class="header-line"></div>
+    </header>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar reveal" data-delay="100">
+      <button class="filter-btn active" data-filter="all">ALL SYSTEMS</button>
+      <button class="filter-btn" data-filter="ai">AI</button>
+      <button class="filter-btn" data-filter="robotics">ROBOTICS</button>
+      <button class="filter-btn" data-filter="astro">ASTRO</button>
+      <button class="filter-btn" data-filter="philosophy">PHILOSOPHY</button>
+      <button class="filter-btn" data-filter="systems">SYSTEMS</button>
+    </div>
+
+    <!-- Grid (rendered by JS) -->
+    <div class="projects-grid" id="projects-grid"></div>
+  </main>
+
+  <!-- Project Modal -->
+  <div class="proj-modal" id="proj-modal" role="dialog" aria-modal="true">
+    <div class="modal-overlay"></div>
+    <div class="modal-inner">
+      <button class="modal-close">[ CLOSE ✕ ]</button>
+      <div class="modal-content">
+        <p class="m-number"></p>
+        <h2 class="m-title"></h2>
+        <div class="m-divider"></div>
+        <p class="m-section-title">// TECHNICAL LOG</p>
+        <p class="m-desc"></p>
+        <p class="m-section-title">// TECH STACK</p>
+        <div class="m-stack"></div>
+        <p class="m-section-title">// SYSTEM STATUS</p>
+        <p class="m-status"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer-dark">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span style="color:var(--a-cyan,#00E5FF)">✦</span> SOORYAVANSHI
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank">GitHub</a>
+        <a href="https://twitter.com" target="_blank">Twitter</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy">© The Sooryavanshi Lineage</p>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

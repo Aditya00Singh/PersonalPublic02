@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Sooryavanshi</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/blog.css" />
+</head>
+<body class="blog-body">
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="loading-bar"></div>
+
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">SOORYAVANSHI</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="blog.html"     class="nav-link active">Blog</a>
+        <a href="gallery.html"  class="nav-link">Gallery</a>
+        <a href="about.html"    class="nav-link">About</a>
+        <a href="contact.html"  class="nav-link">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobile-menu">
+    <button class="menu-close" id="menu-close">✕</button>
+    <nav class="mobile-nav">
+      <a href="index.html"    class="mobile-nav-link">Home</a>
+      <a href="projects.html" class="mobile-nav-link">Projects</a>
+      <a href="blog.html"     class="mobile-nav-link active">Blog</a>
+      <a href="gallery.html"  class="mobile-nav-link">Gallery</a>
+      <a href="about.html"    class="mobile-nav-link">About</a>
+      <a href="contact.html"  class="mobile-nav-link">Contact</a>
+    </nav>
+    <div class="mobile-menu-footer"><p class="lineage">© THE SOORYAVANSHI LINEAGE</p></div>
+  </div>
+
+  <main class="blog-main">
+    <header class="blog-page-header">
+      <p class="section-label">The Cosmic Scholar's Logs</p>
+      <h1 class="blog-page-title">Writings</h1>
+      <p class="blog-page-sub">Dispatches from the intersection of astrophysics, artificial intelligence, classical philosophy, and occasional absurdist comedy.</p>
+    </header>
+
+    <!-- Tag Filter -->
+    <div class="tag-bar reveal">
+      <button class="tag-btn active" data-tag="all">All</button>
+      <button class="tag-btn" data-tag="astrophysics">Astrophysics</button>
+      <button class="tag-btn" data-tag="philosophy">Philosophy</button>
+      <button class="tag-btn" data-tag="programming">Programming</button>
+      <button class="tag-btn" data-tag="humour">Humour</button>
+    </div>
+
+    <!-- Masonry Grid -->
+    <div class="masonry-grid">
+
+      <article class="masonry-item featured reveal" data-tag="astrophysics">
+        <span class="blog-tag">Astrophysics</span>
+        <h2>On the Silence Between Stars: What the Fermi Paradox Gets Wrong</h2>
+        <p>We've been listening for radio signals for sixty years and heard nothing. Perhaps the filter isn't behind us or ahead of us — perhaps it is us, locked in a paradigm of what intelligence should sound like. The cosmos may be full of civilisations broadcasting in mediums we haven't invented yet.</p>
+        <div class="post-footer">
+          <span class="post-meta">Apr 12, 2025 · 12 min read</span>
+          <div class="post-actions">
+            <button class="action-btn" data-action="like"><span>♥</span><span class="like-count">148</span></button>
+            <button class="action-btn" data-action="share">↗ Share</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="masonry-item reveal" data-delay="80" data-tag="philosophy">
+        <span class="blog-tag">Philosophy</span>
+        <h2>Perfectionism is Not a Flaw. It is a Discipline.</h2>
+        <p>The world mistakes obsession for disorder. It is not. It is simply caring at a resolution most people cannot perceive.</p>
+        <div class="post-footer">
+          <span class="post-meta">Mar 28, 2025 · 7 min</span>
+          <div class="post-actions">
+            <button class="action-btn" data-action="like"><span>♥</span><span class="like-count">204</span></button>
+            <button class="action-btn" data-action="share">↗ Share</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="masonry-item reveal" data-delay="160" data-tag="humour">
+        <span class="blog-tag">Humour</span>
+        <h2>I Debugged My Code for 6 Hours. It Was a Missing Semicolon.</h2>
+        <p>A meditation on humility, caffeine dependency, and the quiet cruelty of syntax parsers. Also, a sincere apology to everyone I blamed before checking line 42.</p>
+        <div class="post-footer">
+          <span class="post-meta">Feb 14, 2025 · 4 min</span>
+          <div class="post-actions">
+            <button class="action-btn" data-action="like"><span>♥</span><span class="like-count">391</span></button>
+            <button class="action-btn" data-action="share">↗ Share</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="masonry-item reveal" data-delay="100" data-tag="programming">
+        <span class="blog-tag">Programming</span>
+        <h2>Why I Write Systems Code in Rust and Everything Else in Python</h2>
+        <p>A practical philosophy for choosing languages based on the shape of the problem rather than tribalism or trend. Performance, expressiveness, and the cost of being wrong.</p>
+        <div class="post-footer">
+          <span class="post-meta">Jan 30, 2025 · 9 min</span>
+          <div class="post-actions">
+            <button class="action-btn" data-action="like"><span>♥</span><span class="like-count">87</span></button>
+            <button class="action-btn" data-action="share">↗ Share</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="masonry-item featured reveal" data-delay="180" data-tag="philosophy">
+        <span class="blog-tag">Philosophy</span>
+        <h2>Aristotle Would Have Loved Neural Networks (And Hated How We Talk About Them)</h2>
+        <p>The concept of potential versus actuality maps with eerie precision onto the untrained versus trained state of a deep network. Yet we persist in describing AI with metaphors borrowed from science fiction rather than from the philosophy of mind that has grappled with these questions for millennia. A case for intellectual genealogy.</p>
+        <div class="post-footer">
+          <span class="post-meta">Jan 5, 2025 · 15 min</span>
+          <div class="post-actions">
+            <button class="action-btn" data-action="like"><span>♥</span><span class="like-count">312</span></button>
+            <button class="action-btn" data-action="share">↗ Share</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="masonry-item reveal" data-delay="260" data-tag="astrophysics">
+        <span class="blog-tag">Astrophysics</span>
+        <h2>Dark Matter as Narrative: How Physics Talks About What It Cannot See</h2>
+        <p>We named something "dark matter" before we understood it. Language shapes discovery. A brief essay on scientific epistemology and the audacity of naming the invisible.</p>
+        <div class="post-footer">
+          <span class="post-meta">Dec 18, 2024 · 6 min</span>
+          <div class="post-actions">
+            <button class="action-btn" data-action="like"><span>♥</span><span class="like-count">156</span></button>
+            <button class="action-btn" data-action="share">↗ Share</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><span style="color:var(--accent)">✦</span> SOORYAVANSHI</div>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank">GitHub</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy">© The Sooryavanshi Lineage — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

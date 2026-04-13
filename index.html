@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sooryavanshi — Home</title>
+  <meta name="description" content="Sooryavanshi — Astrophysics, AI, Robotics, Philosophy." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- ── Nav ── -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="loading-bar"></div>
+
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">SOORYAVANSHI</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html"    class="nav-link active">Home</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="blog.html"     class="nav-link">Blog</a>
+        <a href="gallery.html"  class="nav-link">Gallery</a>
+        <a href="about.html"    class="nav-link">About</a>
+        <a href="contact.html"  class="nav-link">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobile-menu">
+    <button class="menu-close" id="menu-close" aria-label="Close menu">✕</button>
+    <nav class="mobile-nav">
+      <a href="index.html"    class="mobile-nav-link active">Home</a>
+      <a href="projects.html" class="mobile-nav-link">Projects</a>
+      <a href="blog.html"     class="mobile-nav-link">Blog</a>
+      <a href="gallery.html"  class="mobile-nav-link">Gallery</a>
+      <a href="about.html"    class="mobile-nav-link">About</a>
+      <a href="contact.html"  class="mobile-nav-link">Contact</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <p class="lineage">© THE SOORYAVANSHI LINEAGE</p>
+    </div>
+  </div>
+
+  <!-- ── Hero ── -->
+  <section id="hero">
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <span class="t-dot red"></span>
+        <span class="t-dot yellow"></span>
+        <span class="t-dot green"></span>
+        <span class="t-title">sooryavanshi@cosmos:~</span>
+      </div>
+      <div class="terminal-body">
+        <div class="terminal-output" id="terminal-output"></div>
+        <div class="terminal-cursor-line">
+          <span>$</span><span class="t-cursor">█</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-portrait">
+      <div class="portrait-frame">
+        <div class="portrait-placeholder">
+          <span class="portrait-initials">S</span>
+        </div>
+        <div class="portrait-border-anim"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Featured Projects Strip ── -->
+  <section id="projects-strip">
+    <div class="strip-header">
+      <span class="section-label">Featured Projects</span>
+      <a href="projects.html" class="see-all">View All →</a>
+    </div>
+    <div class="strip-track-wrapper">
+      <div class="strip-track">
+
+        <div class="strip-card reveal">
+          <p class="card-tag">Artificial Intelligence</p>
+          <h3>AstroNav AI</h3>
+          <p>Reinforcement-learning stellar navigation across N-body gravitational fields.</p>
+          <p class="card-footer">Python · PyTorch · OpenAI Gym</p>
+        </div>
+
+        <div class="strip-card reveal" data-delay="80">
+          <p class="card-tag">Robotics</p>
+          <h3>Autonomous Rover Mk.III</h3>
+          <p>Six-DoF rover with onboard SLAM and a custom OS written in Rust.</p>
+          <p class="card-footer">Rust · ROS2 · LIDAR</p>
+        </div>
+
+        <div class="strip-card reveal" data-delay="160">
+          <p class="card-tag">Philosophy / AI</p>
+          <h3>Logos — Argument Engine</h3>
+          <p>Formal argument validator with syllogistic parsing and fallacy detection.</p>
+          <p class="card-footer">Python · Z3 Solver · spaCy</p>
+        </div>
+
+        <div class="strip-card reveal" data-delay="240">
+          <p class="card-tag">Astrophysics</p>
+          <h3>Distributed Telescope Array</h3>
+          <p>P2P protocol combining amateur scopes for aperture synthesis radio astronomy.</p>
+          <p class="card-footer">Go · gRPC · Signal Processing</p>
+        </div>
+
+        <div class="strip-card reveal" data-delay="320">
+          <p class="card-tag">Systems</p>
+          <h3>Helix OS Kernel</h3>
+          <p>UNIX-like monolithic kernel in Rust—virtual memory, VFS, SMP scheduling.</p>
+          <p class="card-footer">Rust · x86-64 · QEMU</p>
+        </div>
+
+        <div class="strip-card reveal" data-delay="400">
+          <p class="card-tag">Philosophy / Web</p>
+          <h3>ChronoPhilosophy</h3>
+          <p>Interactive timeline of philosophical thought with AI-generated thinker dialogues.</p>
+          <p class="card-footer">TypeScript · React · Claude API</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Featured Blog ── -->
+  <section id="featured-blog">
+    <div class="blog-header">
+      <span class="section-label">From the Logs</span>
+      <a href="blog.html" class="see-all">All Entries →</a>
+    </div>
+    <div class="blog-grid">
+
+      <article class="blog-card featured reveal">
+        <div class="blog-meta">
+          <span class="blog-tag">Astrophysics</span>
+          <span class="blog-date">Apr 2025</span>
+        </div>
+        <h3>On the Silence Between Stars: What the Fermi Paradox Gets Wrong</h3>
+        <p>We've been listening for radio signals for sixty years and heard nothing. Perhaps the filter isn't behind us or ahead of us—perhaps it is us, locked in a paradigm of what intelligence should sound like.</p>
+        <a href="blog.html" class="read-link">Read Entry →</a>
+      </article>
+
+      <article class="blog-card reveal" data-delay="100">
+        <div class="blog-meta">
+          <span class="blog-tag">Philosophy</span>
+          <span class="blog-date">Mar 2025</span>
+        </div>
+        <h3>Perfectionism is Not a Flaw. It is a Discipline.</h3>
+        <p>The world mistakes obsession for disorder. It is not. It is simply caring at a resolution most people cannot perceive.</p>
+        <a href="blog.html" class="read-link">Read →</a>
+      </article>
+
+      <article class="blog-card reveal" data-delay="200">
+        <div class="blog-meta">
+          <span class="blog-tag">Humour</span>
+          <span class="blog-date">Feb 2025</span>
+        </div>
+        <h3>I Debugged My Code for 6 Hours. It Was a Missing Semicolon.</h3>
+        <p>A meditation on humility, caffeine dependency, and the quiet cruelty of syntax parsers.</p>
+        <a href="blog.html" class="read-link">Read →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span style="color:var(--accent)">✦</span> SOORYAVANSHI
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank">GitHub</a>
+        <a href="https://twitter.com" target="_blank">Twitter</a>
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy">© The Sooryavanshi Lineage — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
